@@ -1,5 +1,5 @@
 
-## 🧩 Escalation Probes 
+## 🧩 escalation-probes 
 
 <p align="center">
   <img src="https://img.shields.io/badge/Domain-AI_Safety-navy" />
